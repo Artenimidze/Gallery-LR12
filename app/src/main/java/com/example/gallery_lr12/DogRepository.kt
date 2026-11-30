@@ -1,5 +1,7 @@
 package com.example.gallery_lr12
 
+import com.example.gallery_lr12.dataSource.LocalDataSource
+import com.example.gallery_lr12.dataSource.RemoteDataSource
 import kotlinx.coroutines.flow.Flow
 
 class DogRepository(
