@@ -31,6 +31,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.example.gallery_lr12.BreedEntity
+import com.example.gallery_lr12.R
 import com.example.gallery_lr12.viewModel.BreedListViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -48,7 +49,7 @@ fun BreedListScreen(
                 title = { Text("Породы собак") },
                 actions = {
                     IconButton(onClick = onFavClick) {
-                        Icon("Пока нет", contentDescription = "Избранное")
+                        Icon("Избранное", contentDescription = "Избранное")
                     }
                 }
             )
