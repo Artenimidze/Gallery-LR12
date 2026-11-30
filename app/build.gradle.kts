@@ -45,7 +45,7 @@ dependencies {
     implementation(libs.kotlinx.serialization.json)
     // Room 3 (только KSP, без kapt)
     implementation(libs.androidx.room3.runtime)
-    implementation(libs.androidx.room3.ktx)
+    ksp(libs.androidx.room3.compiler)
     // Retrofit + moshi
     implementation(libs.retrofit)
     implementation(libs.retrofit.moshi)

@@ -21,12 +21,12 @@ kotlinxSerializationCore = "1.9.0"
 [libraries]
 androidx-navigation3-runtime = { module = "androidx.navigation3:navigation3-runtime", version.ref = "navigation3" }
 androidx-navigation3-ui = { module = "androidx.navigation3:navigation3-ui", version.ref = "navigation3" }
+androidx-room3-compiler = { module = "androidx.room3:room3-compiler", version.ref = "room3" }
 kotlinx-serialization-core = { module = "org.jetbrains.kotlinx:kotlinx-serialization-core", version.ref = "kotlinxSerializationCore" }
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref ="kotlinxSerializationCore" }
 
 # Room 3
 androidx-room3-runtime = { module = "androidx.room3:room3-runtime", version.ref = "room3" }
-androidx-room3-ktx = { module = "androidx.room3:room3-ktx", version.ref = "room3" }
 
 # Retrofit + Moshi
 retrofit = { module = "com.squareup.retrofit2:retrofit", version.ref = "retrofit" }
