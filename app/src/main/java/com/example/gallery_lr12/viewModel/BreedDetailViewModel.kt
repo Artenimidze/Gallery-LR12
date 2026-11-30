@@ -1,7 +1,10 @@
 package com.example.gallery_lr12.viewModel
 
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
 import com.example.gallery_lr12.BreedEntity
 import com.example.gallery_lr12.DogRepository
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -45,5 +48,11 @@ class BreedDetailViewModel(
         viewModelScope.launch {
             repository.toggleFavorite(breedId, !current.isFavorite)
         }
+    }
+    companion object {
+        fun factory(repository: DogRepository, breedId: Int): ViewModelProvider.Factory =
+            viewModelFactory {
+                initializer { BreedDetailViewModel(repository, breedId) }
+            }
     }
 }

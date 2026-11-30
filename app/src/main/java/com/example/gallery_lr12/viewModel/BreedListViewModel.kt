@@ -1,7 +1,10 @@
 package com.example.gallery_lr12.viewModel
 
 import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
 import com.example.gallery_lr12.BreedEntity
 import com.example.gallery_lr12.DogRepository
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -57,5 +60,12 @@ class BreedListViewModel(private val repository: DogRepository) : ViewModel() {
                 .onFailure { error.value = it.message }
             refreshing.value = false
         }
+    }
+
+    companion object {
+        fun factory(repository: DogRepository): ViewModelProvider.Factory =
+            viewModelFactory {
+                initializer { BreedListViewModel(repository) }
+            }
     }
 }
