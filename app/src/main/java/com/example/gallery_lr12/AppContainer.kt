@@ -24,7 +24,7 @@ class AppContainer(context: Context) {
     private val okHttpClient = OkHttpClient.Builder()
         .addInterceptor { chain ->
             val request = chain.request().newBuilder()
-                .addHeader("x-api-key", "YOUR_API_KEY_HERE") // Замените на ваш ключ
+                .addHeader("x-api-key", "live_ujPFyHGHhiSEwNAuwwrNwMLodJKDglfL6WLvjjIO7NVkQU6ygntqTQvkV5GMKIZu")
                 .build()
             chain.proceed(request)
         }
