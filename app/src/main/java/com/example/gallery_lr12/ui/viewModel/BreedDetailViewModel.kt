@@ -1,12 +1,12 @@
-package com.example.gallery_lr12.viewModel
+package com.example.gallery_lr12.ui.viewModel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
-import com.example.gallery_lr12.BreedEntity
-import com.example.gallery_lr12.DogRepository
+import com.example.gallery_lr12.data.BreedEntity
+import com.example.gallery_lr12.data.DogRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow

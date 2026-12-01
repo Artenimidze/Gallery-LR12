@@ -1,8 +1,9 @@
-package com.example.gallery_lr12
+package com.example.gallery_lr12.data.dao
 
 import androidx.room3.Dao
 import androidx.room3.Query
 import androidx.room3.Upsert
+import com.example.gallery_lr12.data.BreedEntity
 import kotlinx.coroutines.flow.Flow
 
 @Dao

@@ -1,4 +1,4 @@
-package com.example.gallery_lr12.screens
+package com.example.gallery_lr12.ui.screens
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -28,7 +28,7 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
-import com.example.gallery_lr12.viewModel.BreedDetailViewModel
+import com.example.gallery_lr12.ui.viewModel.BreedDetailViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

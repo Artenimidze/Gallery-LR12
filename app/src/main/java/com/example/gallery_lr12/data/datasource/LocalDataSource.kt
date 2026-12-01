@@ -1,7 +1,7 @@
-package com.example.gallery_lr12.dataSource
+package com.example.gallery_lr12.data.datasource
 
-import com.example.gallery_lr12.BreedDao
-import com.example.gallery_lr12.BreedEntity
+import com.example.gallery_lr12.data.dao.BreedDao
+import com.example.gallery_lr12.data.BreedEntity
 import kotlinx.coroutines.flow.Flow
 
 class LocalDataSource(private val dao: BreedDao) {

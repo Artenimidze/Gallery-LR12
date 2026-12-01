@@ -1,4 +1,4 @@
-package com.example.gallery_lr12.screens
+package com.example.gallery_lr12.ui.screens
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
@@ -14,7 +14,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.example.gallery_lr12.viewModel.FavoriteViewModel
+import com.example.gallery_lr12.ui.viewModel.FavoriteViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

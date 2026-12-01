@@ -1,4 +1,4 @@
-package com.example.gallery_lr12
+package com.example.gallery_lr12.data
 
 import androidx.room3.Entity
 import androidx.room3.PrimaryKey

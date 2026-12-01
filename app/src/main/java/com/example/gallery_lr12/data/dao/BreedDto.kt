@@ -1,4 +1,4 @@
-package com.example.gallery_lr12
+package com.example.gallery_lr12.data.dao
 
 import com.squareup.moshi.Json
 import retrofit2.http.GET

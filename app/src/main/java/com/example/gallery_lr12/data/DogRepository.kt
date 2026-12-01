@@ -1,7 +1,8 @@
-package com.example.gallery_lr12
+package com.example.gallery_lr12.data
 
-import com.example.gallery_lr12.dataSource.LocalDataSource
-import com.example.gallery_lr12.dataSource.RemoteDataSource
+import com.example.gallery_lr12.data.dao.BreedDto
+import com.example.gallery_lr12.data.datasource.LocalDataSource
+import com.example.gallery_lr12.data.datasource.RemoteDataSource
 import kotlinx.coroutines.flow.Flow
 
 class DogRepository(
