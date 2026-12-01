@@ -25,10 +25,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.example.gallery_lr12.ui.viewModel.BreedDetailViewModel
+import com.example.gallery_lr12.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -54,7 +56,7 @@ fun BreedDetailScreen(
                 title = { Text(breed.name) },
                 navigationIcon = {
                     IconButton(onClick = onBack) {
-                        Icon("Стрелка назад", contentDescription = "Назад")
+                        Icon(painter = painterResource(R.drawable.arrowback), contentDescription = "Назад")
                     }
                 }
             )
@@ -62,7 +64,7 @@ fun BreedDetailScreen(
         floatingActionButton = {
             FloatingActionButton(onClick = viewModel::toggleFavorite) {
                 Icon(
-                    imageVector = if (breed.isFavorite) "В избранном" else "НЕ В избранном",
+                    painter = if (breed.isFavorite) painterResource(R.drawable.favorite) else painterResource(R.drawable.favoriteborder),
                     contentDescription = "В избранное"
                 )
             }

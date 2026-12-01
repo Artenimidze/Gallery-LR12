@@ -27,7 +27,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
+import com.example.gallery_lr12.R
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.example.gallery_lr12.data.BreedEntity
@@ -48,7 +50,9 @@ fun BreedListScreen(
                 title = { Text("Породы собак") },
                 actions = {
                     IconButton(onClick = onFavClick) {
-                        Icon("Избранное", contentDescription = "Избранное")
+                        Icon(
+                            painter = painterResource(R.drawable.favorite),
+                            contentDescription = "Избранное")
                     }
                 }
             )
