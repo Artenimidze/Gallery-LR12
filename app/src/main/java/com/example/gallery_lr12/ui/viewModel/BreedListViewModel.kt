@@ -23,6 +23,7 @@ data class BreedListUiState(
     val breeds: List<BreedEntity> = emptyList(),
     val query: String = "",
     val isRefreshing: Boolean = false,
+    val isInitialLoading: Boolean = false,
     val error: String? = null
 )
 
@@ -30,6 +31,7 @@ class BreedListViewModel(private val repository: DogRepository) : ViewModel() {
 
     private val query = MutableStateFlow("")
     private val refreshing = MutableStateFlow(false)
+    private val initialLoading = MutableStateFlow(true)
     private val error = MutableStateFlow<String?>(null)
 
     @OptIn(FlowPreview::class, ExperimentalCoroutinesApi::class)
@@ -38,15 +40,17 @@ class BreedListViewModel(private val repository: DogRepository) : ViewModel() {
             query.debounce(300.milliseconds).flatMapLatest(repository::searchBreeds),
             query,
             refreshing,
+            initialLoading,
             error
-        ) { breeds, q, isRefreshing, err ->
-            BreedListUiState(breeds, q, isRefreshing, err)
+        ) { breeds, q, isRefreshing, isInitialLoading, err ->
+            BreedListUiState(breeds, q, isRefreshing, isInitialLoading, err)
         }.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), BreedListUiState())
 
     init {
         viewModelScope.launch {
             runCatching { repository.ensureInitialized() }
                 .onFailure { error.value = it.message }
+            initialLoading.value = false
         }
     }
 
